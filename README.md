@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/amritesh06/leetcode/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/amritesh06/leetcode/tree/master/0169-majority-element) |
+| [0205-isomorphic-strings](https://github.com/amritesh06/leetcode/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/amritesh06/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/amritesh06/leetcode/tree/master/0242-valid-anagram) |
 | [3866-first-unique-even-element](https://github.com/amritesh06/leetcode/tree/master/3866-first-unique-even-element) |
@@ -61,5 +62,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/amritesh06/leetcode/tree/master/0125-valid-palindrome) |
+| [0205-isomorphic-strings](https://github.com/amritesh06/leetcode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/amritesh06/leetcode/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
